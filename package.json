@@ -1,0 +1,10 @@
+{
+  "name": "melkino-production",
+  "version": "32.0.0",
+  "private": true,
+  "description": "MELKINO production app for Vercel with Firebase database backend",
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "firebase-admin": "^13.4.0"
+  }
+}

@@ -1,0 +1,21 @@
+ملکینو V32 — پکیج واحد قابل استقرار روی Vercel
+
+این پوشه را بدون قرار دادن داخل پوشه اضافی در ریشه مخزن GitHub قرار دهید.
+در ریشه باید فایل‌های index.html و vercel.json دیده شوند.
+
+تنظیم Vercel:
+Framework Preset: Other
+Root Directory: خالی
+Build Command: خالی
+Output Directory: خالی
+Install Command: npm install (پیش‌فرض)
+
+Environment Variables الزامی در Vercel:
+FIREBASE_SERVICE_ACCOUNT_JSON = متن کامل JSON سرویس اکانت Firebase در یک خط
+MELKINO_CODE_PEPPER = یک رشته تصادفی طولانی و محرمانه
+MELKINO_CODE_ENCRYPTION_KEY = یک رشته تصادفی طولانی و محرمانه
+MELKINO_BOOTSTRAP_SECRET = کلید محرمانه ساخت ادمین اولیه
+
+بعد از ثبت Environment Variables، یک Redeploy انجام شود.
+فایل‌های Netlify (_redirects و netlify.toml) عمداً وجود ندارند.
+درگاه پرداخت عمداً غیرفعال است.

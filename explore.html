@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>Explore ملکینو</title>
+
+
+<script>if(window.AuthManager) AuthManager.guard(["consultant", "marketer", "admin"]);</script>
+<script>if(window.AuthManager) AuthManager.guard(["consultant", "marketer", "admin"]);</script>
+<script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-firestore.js"></script>
+
+<style>
+body{font-family:tahoma;background:#f4faf6;margin:0;padding:20px}
+.container{max-width:1200px;margin:auto}
+.card{background:#fff;padding:10px;border-radius:12px;margin:10px;display:inline-block;width:250px;cursor:pointer}
+.card img{width:100%;height:140px;object-fit:cover;border-radius:10px}
+.modal{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.8);display:flex;justify-content:center;align-items:center}
+.modal-content{background:#fff;padding:20px;border-radius:12px;width:80%;max-height:90%;overflow:auto}
+.gallery img{width:100%;margin-bottom:10px}
+.close{float:left;cursor:pointer;font-size:24px}
+button{background:#1a5c3a;color:#fff;border:none;padding:10px;border-radius:8px}
+</style>
+<script src="js/query-manager.js"></script>
+<script src="js/production-runtime.js"></script>
+</head>
+
+<body onload="initExploreFinal()">
+
+<div class="container">
+<h1>اکسپلور ملکینو (حرفه‌ای)</h1>
+<div id="exploreContainer"></div>
+</div>
+
+<script src="js/explore-final.js"></script>
+
+<script>
+firebase.initializeApp({
+  apiKey:"YOUR_KEY",
+  authDomain:"YOUR_DOMAIN",
+  projectId:"YOUR_ID"
+});
+</script>
+
+
+<script src="js/chat-rule.js"></script>
+<script src="js/branding.js"></script>
+<script src="js/tenant-helpers.js"></script>
+<script src="js/product-final.js"></script>
+<script src="js/activity-audit.js"></script>
+<script src="js/production-ui-bridge.js"></script>
+</body>
+</html>
