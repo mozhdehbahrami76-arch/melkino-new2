@@ -1,0 +1,23 @@
+اصلاح خطای Vercel:
+
+خطای قبلی:
+The pattern "api/action.js" defined in functions doesn't match any Serverless Functions inside the api directory.
+
+علت:
+تعریف دستی api/action.js داخل بخش functions در vercel.json باعث خطای اعتبارسنجی شده بود.
+
+اصلاح:
+بخش functions از vercel.json حذف شد. Vercel فایل api/action.js را به صورت خودکار به عنوان Serverless Function شناسایی می‌کند.
+
+تنظیمات Vercel:
+Framework Preset: Other
+Root Directory: خالی
+Build Command: خالی
+Output Directory: خالی
+Install Command: پیش‌فرض
+
+قبل از Deploy، متغیرهای محیطی موردنیاز را در Vercel ثبت کنید:
+FIREBASE_SERVICE_ACCOUNT_JSON
+MELKINO_CODE_PEPPER
+MELKINO_CODE_ENCRYPTION_KEY
+MELKINO_BOOTSTRAP_SECRET
